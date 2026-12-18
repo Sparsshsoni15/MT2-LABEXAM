@@ -1,0 +1,14 @@
+{
+  "name": "mt2-labexam",
+  "version": "1.0.0",
+  "description": "Company Employee Directory - Express REST API and MongoDB practical",
+  "type": "module",
+  "main": "expressApp.js",
+  "scripts": {
+    "start": "node expressApp.js",
+    "dev": "node --watch expressApp.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
